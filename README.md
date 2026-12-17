@@ -44,7 +44,7 @@ Open [http://127.0.0.1:8025](http://127.0.0.1:8025) to read the message, and poi
 sudo snap set mailpit http-address=0.0.0.0:8025
 ```
 
-Changes restart the service, and `sudo snap unset mailpit <option>` restores a default. 
+Changes restart the service, and `sudo snap unset mailpit <option>` restores a default.
 The `mailpit` and `mailpit.sendmail` commands follow the same addresses.
 The web interface has no password by default, so protect it before listening on other interfaces.
 
